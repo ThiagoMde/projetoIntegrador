@@ -1,8 +1,3 @@
-/**
- * Sistema de Denúncias Anônimas - Governo da Paraíba
- * Arquivo: routes/denuncias.js
- * Descrição: Rotas para gerenciamento de denúncias
- */
 
 const express = require('express');
 const router = express.Router();

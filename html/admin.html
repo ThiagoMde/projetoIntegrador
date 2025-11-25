@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso Administrativo - Sistema de Denúncias</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-header">
+            <div class="icon">🔐</div>
+            <h1>Acesso Administrativo</h1>
+            <p>Sistema de Denúncias Anônimas - Governo da Paraíba</p>
+        </div>
+
+        <div class="login-body">
+            <div id="alertBox" class="alert alert-info show">
+                <strong>ℹ️ Área Restrita</strong><br>
+                Acesso exclusivo para administradores autorizados.
+            </div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="usuario">Usuário</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon">👤</span>
+                        <input 
+                            type="text" 
+                            id="usuario" 
+                            placeholder="Digite seu usuário"
+                            required
+                            autocomplete="username"
+                        >
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="senha">Senha</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon">🔒</span>
+                        <input 
+                            type="password" 
+                            id="senha" 
+                            placeholder="Digite sua senha"
+                            required
+                            autocomplete="current-password"
+                        >
+                        <span class="password-toggle" onclick="togglePassword()">👁️</span>
+                    </div>
+                </div>
+
+                <div class="remember-forgot">
+                    <label class="remember-me">
+                        <input type="checkbox" id="lembrar">
+                        <span>Lembrar-me</span>
+                    </label>
+                    <a href="#" class="forgot-password" onclick="esqueceuSenha(event)">Esqueceu a senha?</a>
+                </div>
+
+                <button type="submit" class="btn-login" id="btnLogin">
+                    Entrar
+                </button>
+
+                <div class="loading" id="loading">
+                    <div class="spinner"></div>
+                    <p style="margin-top: 10px; color: var(--gray);">Autenticando...</p>
+                </div>
+            </form>
+
+            <div class="divider">
+                <span>ou</span>
+            </div>
+
+            <div class="back-link">
+                <a href="index.html">← Voltar para a página de denúncias</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+    
+</body>
+</html>

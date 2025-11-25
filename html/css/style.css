@@ -391,6 +391,15 @@ textarea {
     100% { transform: rotate(360deg); }
 }
 
+
+body
+.admin-acess
+{
+    text-align: center;
+    margin-top: 15px;
+}
+
+
 /* ============================================
    RESPONSIVIDADE
    ============================================ */
